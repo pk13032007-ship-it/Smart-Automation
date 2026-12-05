@@ -1,0 +1,6 @@
+{
+  "name": "RailETA AI",
+  "description": "Dynamic AI-powered forecast of expected time of arrival for passenger and coaching trains with live route tracking, delay analysis, weather impact, and historical analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
